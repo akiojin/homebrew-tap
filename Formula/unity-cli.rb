@@ -2,17 +2,17 @@
 class UnityCli < Formula
   desc "Rust CLI for Unity Editor automation over the Unity TCP protocol"
   homepage "https://github.com/akiojin/unity-cli"
-  version "0.18.1"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/akiojin/unity-cli/releases/download/v0.18.1/unity-cli-osx-arm64"
-      sha256 "73283bfff946a4363affc6093fabaf5aaaf878075e3147ee26a445d30888ba5e"
+      url "https://github.com/akiojin/unity-cli/releases/download/v0.19.0/unity-cli-osx-arm64"
+      sha256 "989a9eb54ebf76c9197e32948b80f69704b32c39a86bdcd5c0973b02cc9e1b86"
     end
     on_intel do
-      url "https://github.com/akiojin/unity-cli/releases/download/v0.18.1/unity-cli-osx-x64"
-      sha256 "bbd4884cb0e7de60241a6c38255486e86e506221586aec6a8412187426f74500"
+      url "https://github.com/akiojin/unity-cli/releases/download/v0.19.0/unity-cli-osx-x64"
+      sha256 "036120583cc9c8ab8f8fc32dc00397f5660d31fde548837afe23b9e989b5af13"
 
       # Intel macOS loads ONNX Runtime dynamically for reference embeddings.
       depends_on "onnxruntime"
@@ -21,12 +21,12 @@ class UnityCli < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/akiojin/unity-cli/releases/download/v0.18.1/unity-cli-linux-arm64"
-      sha256 "adcf93e3e75fdb29a7262c84d0a3b91a83d7aeee93bf26b4e0c220a366b22f22"
+      url "https://github.com/akiojin/unity-cli/releases/download/v0.19.0/unity-cli-linux-arm64"
+      sha256 "a668723f74a5c1f1e82c03829155beccef4b041c451189dc375a40f9ee27680e"
     end
     on_intel do
-      url "https://github.com/akiojin/unity-cli/releases/download/v0.18.1/unity-cli-linux-x64"
-      sha256 "f0b12f5e4815e77a7c71098903ff9e1dd86ca350dd59e06f50fa27fd256b0a8e"
+      url "https://github.com/akiojin/unity-cli/releases/download/v0.19.0/unity-cli-linux-x64"
+      sha256 "a7d047e2b61bba016b09cd9248f2090c3f90a304e720eb022c787505f5270d46"
     end
   end
 
